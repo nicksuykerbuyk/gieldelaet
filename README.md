@@ -3,7 +3,9 @@
 Demowebsite voor een fictief HVAC-bedrijf, gemaakt door Billie Branding.
 De volledige site (Home, Diensten, Over ons, Contact) draait als één Cloudflare Worker.
 
-Live: https://aerven-hvac-demo.nick-c6f.workers.dev
+Live: https://gieldelaet.nick-c6f.workers.dev
+
+Elke push naar `main` wordt automatisch gepubliceerd via Cloudflare Workers Builds.
 
 ## Structuur
 
@@ -14,7 +16,7 @@ Live: https://aerven-hvac-demo.nick-c6f.workers.dev
 
 ```bash
 npx wrangler dev      # lokaal op http://localhost:8787
-npx wrangler deploy   # naar Cloudflare
+npx wrangler deploy   # handmatig naar Cloudflare (normaal niet nodig)
 ```
 
 ## Let op
