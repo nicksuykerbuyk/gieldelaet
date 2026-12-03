@@ -199,6 +199,9 @@ footer.site{border-top:1px solid var(--line);padding:5rem 0 2.5rem;font-size:.93
 
   const nav = [["/", "Home"], ["/diensten", "Diensten"], ["/over-mij", "Over mij"], ["/contact", "Contact"]];
 
+  let h = 0; for (const ch of css) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const CSS_V = h.toString(36);
+
   const ph = (label) => `<div class="ph" role="img" aria-label="Plaatshouder voor foto: ${label}"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>Foto: ${label}</span></div>`;
 
   function layout(path, title, desc, body, head = "", scripts = "") {
@@ -208,7 +211,7 @@ footer.site{border-top:1px solid var(--line);padding:5rem 0 2.5rem;font-size:.93
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F2A3D'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23A4522A'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/style.css">${head}</head><body>
+<link rel="stylesheet" href="/style.css?v=${CSS_V}">${head}</head><body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <div class="demo">Demosite: gegevens en formulier zijn nog niet echt.</div>
 <header class="site"><div class="wrap bar">
