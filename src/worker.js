@@ -263,10 +263,10 @@ ${path === "/" ? dialScript : ""}${scripts}
  if(!window.L)return;
  const essen=[51.4686,4.4669];
  const map=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
+ map.fitBounds(L.latLng(essen).toBounds(52000),{padding:[16,16]});
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const c=L.circle(essen,{radius:25000,color:'#A4522A',weight:2,fillColor:'#A4522A',fillOpacity:.08}).addTo(map);
  L.circleMarker(essen,{radius:7,color:'#fff',weight:2,fillColor:'#A4522A',fillOpacity:1}).addTo(map).bindTooltip('Essen',{permanent:true,direction:'right',offset:[8,0]});
- map.fitBounds(c.getBounds(),{padding:[16,16]});
 })();
 </script>`;
 
