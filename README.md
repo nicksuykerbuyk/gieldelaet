@@ -1,7 +1,7 @@
-# Aerven Klimaattechniek (demosite)
+# Giel De Laet (demosite)
 
-Demowebsite voor een fictief HVAC-bedrijf, gemaakt door Billie Branding.
-De volledige site (Home, Diensten, Over ons, Contact) draait als één Cloudflare Worker.
+Demowebsite voor Giel De Laet, gemaakt door Billie Branding.
+De volledige site (Home, Diensten, Over mij, Contact) draait als één Cloudflare Worker.
 
 Live: https://gieldelaet.nick-c6f.workers.dev
 
@@ -21,4 +21,4 @@ npx wrangler deploy   # handmatig naar Cloudflare (normaal niet nodig)
 
 ## Let op
 
-Alle inhoud is fictief. Het contactformulier verstuurt of bewaart niets, en de pagina's staan op `noindex`.
+Teksten, gegevens en foto's zijn nog plaatshouders. Het contactformulier verstuurt of bewaart niets, en de pagina's staan op `noindex`.

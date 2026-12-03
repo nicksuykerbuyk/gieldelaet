@@ -1,11 +1,11 @@
 const app = function app() {
   const PHONE = "03 000 00 00";
-  const MAIL = "info@aerven-demo.be";
+  const MAIL = "info@gieldelaet.be";
 
   const css = `
 :root{--ink:#0F2A3D;--text:#3B5263;--muted:#6B7F8D;--frost:#EEF3F6;--paper:#fff;--line:#D3DDE4;--copper:#A4522A;--copper-2:#8C4220;--warm:#E07A3F;--cool:#3E8FBE;--r:6px}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:"Archivo",system-ui,sans-serif;font-stretch:100%;font-size:1.0625rem;line-height:1.6;color:var(--text);background:var(--paper)}
+body{margin:0;font-family:"Archivo",system-ui,sans-serif;font-stretch:100%;font-size:1.0625rem;line-height:1.7;color:var(--text);background:var(--paper)}
 img,svg{display:block;max-width:100%}
 a{color:var(--ink);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--cool);outline-offset:3px;border-radius:2px}
@@ -13,17 +13,17 @@ h1,h2,h3{font-family:"Archivo",sans-serif;color:var(--ink);font-stretch:125%;fon
 h1{font-size:clamp(2.6rem,6.4vw,5rem)}
 h2{font-size:clamp(1.9rem,3.6vw,2.75rem)}
 h3{font-size:1.375rem;line-height:1.2}
-p{margin:0 0 1em;max-width:62ch}
-.wrap{width:min(1180px,100% - 3rem);margin-inline:auto}
+p{margin:0 0 1.15em;max-width:62ch}
+.wrap{width:min(1160px,100% - 4rem);margin-inline:auto}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:10}
 .demo{background:var(--ink);color:#C9D7E1;font-size:.8125rem;text-align:center;padding:.4rem 1rem}
 header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
-.bar{display:flex;align-items:center;gap:2rem;min-height:76px}
+.bar{display:flex;align-items:center;gap:2.5rem;min-height:88px}
 .logo{display:flex;align-items:baseline;gap:.55rem;text-decoration:none;margin-right:auto;white-space:nowrap}
-.logo b{display:inline-flex;align-items:baseline;font-stretch:125%;font-weight:900;font-size:1.6rem;color:var(--ink);letter-spacing:-.02em}
+.logo b{display:inline-flex;align-items:baseline;font-stretch:125%;font-weight:900;font-size:1.45rem;color:var(--ink);letter-spacing:-.02em}
 .logo span{font-size:.875rem;color:var(--muted)}
 .logo i{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:var(--copper);margin-left:.1rem;font-style:normal}
-nav.main ul{display:flex;gap:1.75rem;list-style:none;margin:0;padding:0}
+nav.main ul{display:flex;gap:2.25rem;list-style:none;margin:0;padding:0}
 nav.main a{text-decoration:none;font-weight:500;color:var(--text);padding:.4rem 0;border-bottom:2px solid transparent}
 nav.main a:hover{color:var(--ink)}
 nav.main a[aria-current=page]{color:var(--ink);border-color:var(--copper)}
@@ -43,15 +43,15 @@ nav.main a[aria-current=page]{color:var(--ink);border-color:var(--copper)}
  .nav-call{display:block;padding-top:.75rem}
  nav.main .nav-call a{display:flex;color:#fff;padding:.85rem 1rem}
 }
-section{padding:clamp(4rem,8vw,6.5rem) 0}
+section{padding:clamp(5.5rem,10vw,9rem) 0}
 .lede{font-size:1.25rem;color:var(--text);max-width:52ch}
-.hero{padding-top:clamp(3rem,6vw,5rem);background:linear-gradient(180deg,var(--frost),#fff 85%)}
-.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
-.hero h1{margin-bottom:1.5rem}
-.hero .lede{margin-bottom:2rem}
+.hero{padding-top:clamp(4.5rem,8vw,7.5rem);background:linear-gradient(180deg,var(--frost),#fff 85%)}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(3rem,6vw,6.5rem);align-items:center}
+.hero h1{margin-bottom:1.75rem}
+.hero .lede{margin-bottom:2.5rem}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
-.dial{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.75rem;box-shadow:0 30px 60px -30px rgba(15,42,61,.35);max-width:440px;width:100%;justify-self:end}
+.dial{background:#fff;border:1px solid var(--line);border-radius:16px;padding:2.25rem;box-shadow:0 30px 60px -30px rgba(15,42,61,.35);max-width:440px;width:100%;justify-self:end}
 @media (max-width:900px){.dial{justify-self:start}}
 .dial-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem}
 .dial-head p{margin:0;font-size:.9375rem;color:var(--muted)}
@@ -66,63 +66,82 @@ section{padding:clamp(4rem,8vw,6.5rem) 0}
 #arc{transition:stroke-dashoffset .9s cubic-bezier(.3,.7,.2,1),stroke .6s}
 .dial-foot{border-top:1px solid var(--line);margin-top:1rem;padding-top:1rem;font-size:.9375rem}
 .dial-foot p{margin:0}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:clamp(3rem,6vw,4.5rem)}
-.facts div{padding:1.25rem 1.25rem 0 0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2.5rem;border-top:1px solid var(--line);margin-top:clamp(4.5rem,8vw,7rem)}
+.facts div{padding:1.75rem 0 0}
 .facts dt{font-weight:700;color:var(--ink)}
 .facts dd{margin:.2rem 0 0;font-size:.9375rem;color:var(--muted)}
-@media (max-width:900px){.facts{grid-template-columns:1fr 1fr;column-gap:2rem}}
-.head-row{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.5rem;flex-wrap:wrap}
+.head-row{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.5rem;flex-wrap:wrap}
 .head-row p{margin:0}
-.svc-list{border-top:2px solid var(--ink)}
-.svc{display:grid;grid-template-columns:minmax(220px,1fr) 2fr auto;gap:2rem;align-items:baseline;padding:1.75rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
-.svc h3{font-size:1.6rem}
-.svc p{margin:0}
-.svc .go{font-weight:600;color:var(--copper);white-space:nowrap}
+.svc-wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(3rem,7vw,7rem);align-items:start}
+.svc-wrap .ph{position:sticky;top:120px;aspect-ratio:4/5}
+.svc-wrap .head-row{display:block;margin-bottom:2.5rem}
+.svc-wrap .head-row h2{margin-bottom:1rem}
+.svc-list{border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:1fr auto;gap:.6rem 2rem;align-items:center;padding:2rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.svc h3{font-size:1.45rem;grid-column:1}
+.svc p{margin:0;grid-column:1;max-width:48ch}
+.svc .go{grid-column:2;grid-row:1/3;font-weight:600;color:var(--copper);white-space:nowrap}
 a.svc:hover h3{color:var(--copper)}
-@media (max-width:760px){.svc{grid-template-columns:1fr;gap:.5rem}}
+@media (max-width:900px){.svc-wrap{grid-template-columns:1fr}.svc-wrap .ph{position:static;aspect-ratio:16/10}}
+@media (max-width:600px){.svc{grid-template-columns:1fr}.svc .go{grid-column:1;grid-row:auto}}
+.ph{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#DCE6EC,#F1F5F8);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.875rem;min-height:240px}
+.ph::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(15,42,61,.035) 22px 23px);pointer-events:none}
+.ph span{position:relative;z-index:1;display:grid;justify-items:center;gap:.6rem;padding:1.5rem}
+.ph svg{width:44px;height:44px;opacity:.55}
 .band{background:var(--frost)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;list-style:none;padding:0;margin:3rem 0 0;counter-reset:s}
-.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:1rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2.75rem;list-style:none;padding:0;margin:3.5rem 0 0;counter-reset:s}
+.steps li{counter-increment:s;border-top:1px solid #B9C8D3;padding-top:1.5rem}
 .steps li::before{content:counter(s);display:block;font-stretch:125%;font-weight:800;font-size:2.25rem;color:var(--copper);line-height:1;margin-bottom:.75rem}
 .steps h3{font-size:1.2rem;margin-bottom:.5rem}
 .steps p{font-size:.9375rem;margin:0}
 @media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.steps{grid-template-columns:1fr}}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,7vw,7rem);align-items:start}
 @media (max-width:860px){.split{grid-template-columns:1fr}}
-.checks{list-style:none;padding:0;margin:1.25rem 0 0}
-.checks li{position:relative;padding:.6rem 0 .6rem 2rem;border-bottom:1px solid var(--line)}
-.checks li::before{content:"";position:absolute;left:0;top:1.05rem;width:.9rem;height:.5rem;border-left:2.5px solid var(--copper);border-bottom:2.5px solid var(--copper);transform:rotate(-45deg)}
+.checks{list-style:none;padding:0;margin:1.5rem 0 0}
+.checks li{position:relative;padding:.85rem 0 .85rem 2.1rem;border-bottom:1px solid var(--line)}
+.checks li::before{content:"";position:absolute;left:0;top:1.3rem;width:.9rem;height:.5rem;border-left:2.5px solid var(--copper);border-bottom:2.5px solid var(--copper);transform:rotate(-45deg)}
 .cta{background:var(--ink);color:#C9D7E1}
-.cta h2{color:#fff;margin-bottom:1rem}
+.cta h2{color:#fff;margin-bottom:1.25rem}
 .cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
 .cta p{margin:0}
 .cta .btn-ghost{border-color:#fff;color:#fff}.cta .btn-ghost:hover{background:rgba(255,255,255,.08)}
-.page-head{background:var(--frost);padding:clamp(3.5rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,3.5rem)}
-.page-head h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin-bottom:1.25rem}
+.page-head{background:var(--frost);padding:clamp(4.5rem,9vw,7.5rem) 0 clamp(3.5rem,6vw,5rem)}
+.page-head h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin-bottom:1.5rem}
 .crumb{font-size:.875rem;color:var(--muted);margin-bottom:1.5rem}
 .crumb a{color:var(--muted)}
-.detail{display:grid;grid-template-columns:minmax(240px,1fr) 2fr;gap:clamp(2rem,5vw,5rem);padding:3.5rem 0;border-bottom:1px solid var(--line)}
+.detail{display:grid;grid-template-columns:minmax(240px,1fr) 2fr;gap:clamp(2.5rem,6vw,6rem);padding:5rem 0;border-bottom:1px solid var(--line)}
 .detail:first-child{padding-top:0}
 .detail h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:.75rem}
 .detail .for{color:var(--muted);font-size:.9375rem}
-.meta{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:1.5rem;font-size:.9375rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:2rem;font-size:.9375rem}
 .meta span b{color:var(--ink)}
 @media (max-width:760px){.detail{grid-template-columns:1fr;gap:1rem}}
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2.5rem}
-.person{border-top:2px solid var(--ink);padding-top:1rem}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;margin-top:3.5rem}
+.person{border-top:1px solid #B9C8D3;padding-top:1.5rem}
 .mono{width:56px;height:56px;border-radius:50%;background:var(--frost);color:var(--ink);display:grid;place-items:center;font-stretch:125%;font-weight:800;margin-bottom:1rem}
 .person h3{font-size:1.2rem}
 .person .role{color:var(--copper);font-weight:600;font-size:.9375rem;margin:.2rem 0 .6rem}
 .person p{font-size:.9375rem}
 @media (max-width:860px){.team{grid-template-columns:1fr}}
-.timeline{list-style:none;margin:2rem 0 0;padding:0;border-left:2px solid var(--line)}
-.timeline li{padding:0 0 1.75rem 1.5rem;position:relative}
+.timeline{list-style:none;margin:3rem 0 0;padding:0;border-left:2px solid var(--line)}
+.timeline li{padding:0 0 2rem 1.75rem;position:relative}
 .timeline li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--copper)}
 .timeline b{display:block;color:var(--ink);font-stretch:125%;font-weight:800;font-size:1.15rem}
-.towns{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.25rem 0 0}
+.towns{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:2rem 0 0}
+.about{display:grid;grid-template-columns:5fr 7fr;gap:clamp(3rem,7vw,7rem);align-items:start}
+.about .ph{aspect-ratio:4/5;position:sticky;top:120px}
+@media (max-width:860px){.about{grid-template-columns:1fr}.about .ph{position:static;aspect-ratio:1/1;max-width:420px}}
+.values{display:grid;grid-template-columns:5fr 7fr;gap:clamp(3rem,7vw,7rem);align-items:start}
+.values .checks{margin-top:0}
+@media (max-width:860px){.values{grid-template-columns:1fr}}
+.area{display:grid;grid-template-columns:5fr 7fr;gap:clamp(3rem,7vw,7rem);align-items:center}
+.map{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#E8EEF2;aspect-ratio:4/3;z-index:0}
+.map .leaflet-tile-pane{filter:grayscale(1) contrast(.9) brightness(1.06)}
+.map .leaflet-control-attribution{font-size:.6875rem}
+@media (max-width:860px){.area{grid-template-columns:1fr}}
 .towns li{border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.9375rem;background:#fff}
-form{display:grid;gap:1.25rem}
+form{display:grid;gap:1.5rem}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
 @media (max-width:600px){.row2{grid-template-columns:1fr}}
 label{display:block;font-weight:600;color:var(--ink);margin-bottom:.35rem;font-size:.9375rem}
@@ -130,20 +149,18 @@ label small{font-weight:400;color:var(--muted)}
 input,select,textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #B9C8D3;border-radius:var(--r);padding:.75rem .85rem}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cool);box-shadow:0 0 0 3px rgba(62,143,190,.25)}
 textarea{min-height:150px;resize:vertical}
-.aside{background:var(--frost);border-radius:12px;padding:2rem}
-.aside h2{font-size:1.5rem;margin-bottom:1rem}
+.aside{background:var(--frost);border-radius:16px;padding:2.5rem}
+.aside h2{font-size:1.5rem;margin-bottom:1.25rem}
 .aside dl{margin:0}
-.aside dt{font-weight:700;color:var(--ink);margin-top:1.1rem}
+.aside dt{font-weight:700;color:var(--ink);margin-top:1.35rem}
 .aside dd{margin:.15rem 0 0}
-.urgent{border-left:4px solid var(--copper);background:#fff;padding:1rem 1.25rem;margin-top:1.5rem;border-radius:0 var(--r) var(--r) 0}
-.urgent p{margin:0}
 .notice{background:#fff;border:1.5px solid var(--cool);border-radius:var(--r);padding:1rem 1.25rem}
-footer.site{border-top:1px solid var(--line);padding:3.5rem 0 2rem;font-size:.9375rem}
-.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem}
+footer.site{border-top:1px solid var(--line);padding:5rem 0 2.5rem;font-size:.9375rem}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem}
 .foot h2{font-size:1rem;font-stretch:100%;font-weight:700;margin-bottom:.75rem}
 .foot ul{list-style:none;padding:0;margin:0}.foot li{margin:.3rem 0}
 .foot a{color:var(--text)}
-.legal{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--muted);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.legal{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 @media (max-width:860px){.foot{grid-template-columns:1fr 1fr}}
 .band .mono{background:#fff}
 @media (max-width:900px) and (min-width:601px){
@@ -152,9 +169,9 @@ footer.site{border-top:1px solid var(--line);padding:3.5rem 0 2rem;font-size:.93
  .dial-foot{border-top:0;margin-top:0;padding-top:0;padding-left:2rem;border-left:1px solid var(--line);font-size:1rem}
 }
 @media (max-width:600px){
- section{padding:3.5rem 0}
- .wrap{width:min(1180px,100% - 2.5rem)}
- .hero{padding-top:2.5rem}
+ section{padding:4.5rem 0}
+ .wrap{width:min(1160px,100% - 2.5rem)}
+ .hero{padding-top:3.5rem}
  .lede{font-size:1.125rem}
  .actions{flex-direction:column}
  .actions .btn{width:100%}
@@ -162,37 +179,40 @@ footer.site{border-top:1px solid var(--line);padding:3.5rem 0 2rem;font-size:.93
  .dial-head{flex-direction:column;align-items:flex-start;gap:.75rem}
  .seg{width:100%}.seg button{flex:1}
  .temp{font-size:3.75rem}
- .facts{grid-template-columns:1fr;margin-top:2.5rem}
- .facts div{padding:1rem 0;border-bottom:1px solid var(--line)}
- .head-row{margin-bottom:1.5rem}
- .svc{padding:1.25rem 0}.svc h3{font-size:1.35rem}
- .steps{margin-top:2rem;gap:1.5rem}
- .detail{padding:2.5rem 0}
+ .facts{grid-template-columns:1fr;margin-top:3.5rem}
+ .facts div{padding:1.25rem 0;border-bottom:1px solid var(--line)}
+ .head-row{margin-bottom:2rem}
+ .svc{padding:1.5rem 0}.svc h3{font-size:1.3rem}
+ .steps{margin-top:2.5rem;gap:2rem}
+ .detail{padding:3.5rem 0}
  .team{gap:1.5rem}
- .aside{padding:1.5rem}
+ .aside{padding:1.75rem}
  .foot{grid-template-columns:1fr 1fr;row-gap:2.25rem}
  .foot>div:first-child{grid-column:1/-1}
  .foot li{overflow-wrap:anywhere}
  .legal{flex-direction:column;gap:.25rem;margin-top:2rem}
 }
-@media (max-width:350px){.logo span{display:none}.foot{grid-template-columns:1fr}}
+@media (max-width:520px){.logo span{display:none}}
+@media (max-width:350px){.foot{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 `;
 
-  const nav = [["/", "Home"], ["/diensten", "Diensten"], ["/over-ons", "Over ons"], ["/contact", "Contact"]];
+  const nav = [["/", "Home"], ["/diensten", "Diensten"], ["/over-mij", "Over mij"], ["/contact", "Contact"]];
 
-  function layout(path, title, desc, body) {
+  const ph = (label) => `<div class="ph" role="img" aria-label="Plaatshouder voor foto: ${label}"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="18" height="13" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg>Foto: ${label}</span></div>`;
+
+  function layout(path, title, desc, body, head = "", scripts = "") {
     const links = nav.map(([h, l]) => `<li><a href="${h}"${h === path ? ' aria-current="page"' : ""}>${l}</a></li>`).join("");
     return `<!DOCTYPE html><html lang="nl-BE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F2A3D'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23A4522A'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/style.css"></head><body>
+<link rel="stylesheet" href="/style.css">${head}</head><body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
-<div class="demo">Demosite: Aerven Klimaattechniek is een fictief bedrijf. Gegevens en formulier zijn niet echt.</div>
+<div class="demo">Demosite: gegevens en formulier zijn nog niet echt.</div>
 <header class="site"><div class="wrap bar">
-<a class="logo" href="/" aria-label="Aerven Klimaattechniek, naar home"><b>Aerven<i></i></b><span>klimaattechniek</span></a>
+<a class="logo" href="/" aria-label="Giel De Laet, naar home"><b>Giel De Laet<i></i></b><span>klimaattechniek</span></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
 <nav class="main" id="menu" aria-label="Hoofdmenu"><ul>${links}<li class="nav-call"><a class="btn btn-call" href="tel:+3230000000">Bel ${PHONE}</a></li></ul></nav>
 <a class="btn btn-call" href="tel:+3230000000">Bel ${PHONE}</a>
@@ -200,19 +220,19 @@ footer.site{border-top:1px solid var(--line);padding:3.5rem 0 2rem;font-size:.93
 <main id="inhoud">${body}</main>
 <footer class="site"><div class="wrap">
 <div class="foot">
-<div><a class="logo" href="/"><b>Aerven<i></i></b><span>klimaattechniek</span></a><p style="margin-top:1rem">Warmtepompen, airco en ventilatie voor woningen en kleine bedrijven in de Noorderkempen.</p></div>
+<div><a class="logo" href="/"><b>Giel De Laet<i></i></b><span>klimaattechniek</span></a><p style="margin-top:1rem">Warmtepompen, airco en ventilatie voor woningen en kleine bedrijven in de Noorderkempen.</p></div>
 <div><h2>Diensten</h2><ul><li><a href="/diensten#warmtepompen">Warmtepompen</a></li><li><a href="/diensten#airco">Airconditioning</a></li><li><a href="/diensten#ventilatie">Ventilatie</a></li><li><a href="/diensten#onderhoud">Onderhoud</a></li></ul></div>
-<div><h2>Bedrijf</h2><ul><li><a href="/over-ons">Over ons</a></li><li><a href="/over-ons#werkgebied">Werkgebied</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div><h2>Bedrijf</h2><ul><li><a href="/over-mij">Over mij</a></li><li><a href="/over-mij#werkgebied">Werkgebied</a></li><li><a href="/contact">Contact</a></li></ul></div>
 <div><h2>Contact</h2><ul><li>Ambachtsweg 14<br>2910 Essen</li><li><a href="tel:+3230000000">${PHONE}</a></li><li>${MAIL}</li></ul></div>
 </div>
-<div class="legal"><span>© 2026 Aerven Klimaattechniek (fictief)</span><span>Ontwerp: Billie Branding</span></div>
+<div class="legal"><span>© 2026 Giel De Laet</span><span>Ontwerp: Billie Branding</span></div>
 </div></footer>
 <script>
 const t=document.querySelector('.menu-toggle'),m=document.getElementById('menu');
 t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o);t.textContent=o?'Sluiten':'Menu'});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open')){m.classList.remove('open');t.setAttribute('aria-expanded',false);t.textContent='Menu';t.focus()}});
 </script>
-${path === "/" ? dialScript : ""}
+${path === "/" ? dialScript : ""}${scripts}
 </body></html>`;
   }
 
@@ -237,12 +257,25 @@ ${path === "/" ? dialScript : ""}
 })();
 </script>`;
 
-  const home = layout("/", "Aerven Klimaattechniek | Warmtepompen, airco en ventilatie in Essen", "Aerven installeert en onderhoudt warmtepompen, airco en ventilatie in de Noorderkempen. Vaste prijs vooraf, vaste technicus per woning.", `
+  const mapScript = `<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin></script>
+<script>
+(function(){
+ if(!window.L)return;
+ const essen=[51.4686,4.4669];
+ const map=L.map('map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ const c=L.circle(essen,{radius:25000,color:'#A4522A',weight:2,fillColor:'#A4522A',fillOpacity:.08}).addTo(map);
+ L.circleMarker(essen,{radius:7,color:'#fff',weight:2,fillColor:'#A4522A',fillOpacity:1}).addTo(map).bindTooltip('Essen',{permanent:true,direction:'right',offset:[8,0]});
+ map.fitBounds(c.getBounds(),{padding:[16,16]});
+})();
+</script>`;
+
+  const home = layout("/", "Giel De Laet | Warmtepompen, airco en ventilatie in Essen", "Giel De Laet installeert en onderhoudt warmtepompen, airco en ventilatie in de Noorderkempen. Vaste prijs vooraf, vaste technicus per woning.", `
 <section class="hero"><div class="wrap">
 <div class="hero-grid">
 <div>
 <h1>Warm in januari. Koel in juli.</h1>
-<p class="lede">Aerven installeert en onderhoudt warmtepompen, airco en ventilatie in de Noorderkempen. Je krijgt een vaste prijs vooraf en één vaste technicus die je woning kent.</p>
+<p class="lede">Giel De Laet installeert en onderhoudt warmtepompen, airco en ventilatie in de Noorderkempen. Je krijgt een vaste prijs vooraf en één vaste technicus die je woning kent.</p>
 <div class="actions"><a class="btn btn-primary" href="/contact">Plan een gratis plaatsbezoek</a><a class="btn btn-ghost" href="/diensten">Bekijk onze diensten</a></div>
 </div>
 <div class="dial" aria-labelledby="dial-title">
@@ -261,19 +294,21 @@ ${path === "/" ? dialScript : ""}
 </div>
 <dl class="facts">
 <div><dt>Erkend technicus</dt><dd>F-gassen en gasvormige brandstoffen</dd></div>
-<div><dt>Binnen 24 uur ter plaatse</dt><dd>bij storing, ook in het weekend</dd></div>
 <div><dt>5 jaar garantie</dt><dd>op elke installatie, onderdelen en werkuren</dd></div>
 <div><dt>Sinds 2009 in Essen</dt><dd>ruim 2.400 installaties geplaatst</dd></div>
 </dl>
 </div></section>
 
-<section><div class="wrap">
+<section><div class="wrap svc-wrap">
+${ph("technicus aan het werk bij een installatie")}
+<div>
 <div class="head-row"><h2>Wat we doen</h2><p>Van de eerste berekening tot het jaarlijkse onderhoud.</p></div>
 <div class="svc-list">
 <a class="svc" href="/diensten#warmtepompen"><h3>Warmtepompen</h3><p>Lucht-water en hybride warmtepompen voor nieuwbouw en renovatie, berekend op het warmteverlies van je woning.</p><span class="go">Meer info</span></a>
 <a class="svc" href="/diensten#airco"><h3>Airconditioning</h3><p>Stille split- en multisplit-systemen die koelen in de zomer en bijverwarmen in het tussenseizoen.</p><span class="go">Meer info</span></a>
 <a class="svc" href="/diensten#ventilatie"><h3>Ventilatie</h3><p>Systeem C en D met warmterecuperatie, zodat je frisse lucht binnenhaalt zonder warmte te verliezen.</p><span class="go">Meer info</span></a>
 <a class="svc" href="/diensten#onderhoud"><h3>Onderhoud en herstelling</h3><p>Jaarlijks nazicht, wettelijke attesten en snelle hulp bij storing, ook voor toestellen die wij niet plaatsten.</p><span class="go">Meer info</span></a>
+</div>
 </div>
 </div></section>
 
@@ -288,7 +323,7 @@ ${path === "/" ? dialScript : ""}
 </div></section>
 
 <section><div class="wrap split">
-<div><h2>Waarom mensen voor Aerven kiezen</h2><p class="lede" style="margin-top:1.25rem">We zijn een klein team. Dat betekent dat de persoon die je offerte maakt, ook weet hoe je installatie werkt.</p></div>
+<div><h2>Waarom mensen voor Giel De Laet kiezen</h2><p class="lede" style="margin-top:1.25rem">We zijn een klein team. Dat betekent dat de persoon die je offerte maakt, ook weet hoe je installatie werkt.</p></div>
 <ul class="checks">
 <li>Eén vaste technicus per klant, die je dossier kent</li>
 <li>Vaste prijs vooraf, zonder verrassingen achteraf</li>
@@ -303,7 +338,7 @@ ${path === "/" ? dialScript : ""}
 <div class="actions"><a class="btn btn-primary" href="/contact">Plan een plaatsbezoek</a><a class="btn btn-ghost" href="tel:+3230000000">Bel ${PHONE}</a></div>
 </div></section>`);
 
-  const diensten = layout("/diensten", "Diensten | Aerven Klimaattechniek", "Warmtepompen, airconditioning, ventilatie en onderhoud door Aerven Klimaattechniek in Essen en omgeving.", `
+  const diensten = layout("/diensten", "Diensten | Giel De Laet", "Warmtepompen, airconditioning, ventilatie en onderhoud door Giel De Laet in Essen en omgeving.", `
 <div class="page-head"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / Diensten</p>
 <h1>Diensten</h1>
@@ -368,36 +403,36 @@ ${path === "/" ? dialScript : ""}
 <div class="actions"><a class="btn btn-primary" href="/contact">Stel je vraag</a></div>
 </div></section>`);
 
-  const over = layout("/over-ons", "Over ons | Aerven Klimaattechniek", "Aerven Klimaattechniek is een familiebedrijf uit Essen met een klein team van erkende technici.", `
+  const over = layout("/over-mij", "Over mij | Giel De Laet", "Giel De Laet is een familiebedrijf uit Essen met een klein team van erkende technici.", `
 <div class="page-head"><div class="wrap">
-<p class="crumb"><a href="/">Home</a> / Over ons</p>
-<h1>Over ons</h1>
-<p class="lede">Aerven begon in 2009 met één bestelwagen en een eenvoudig principe: doe het werk zoals je het in je eigen huis zou willen.</p>
+<p class="crumb"><a href="/">Home</a> / Over mij</p>
+<h1>Over mij</h1>
+<p class="lede">Giel De Laet begon in 2009 met één bestelwagen en een eenvoudig principe: doe het werk zoals je het in je eigen huis zou willen.</p>
 </div></div>
-<section><div class="wrap split">
+<section><div class="wrap about">
+${ph("Giel De Laet, zaakvoerder")}
 <div>
 <h2>Klein gebleven, met opzet</h2>
-<p style="margin-top:1.25rem">Pieter Aerts startte Aerven na twaalf jaar als technicus bij een grote installateur. Hij zag te vaak installaties die te groot waren gekozen, haastig geplaatst en daarna nooit meer bekeken.</p>
+<p style="margin-top:1.25rem">Giel De Laet startte zijn zaak na twaalf jaar als technicus bij een grote installateur. Hij zag te vaak installaties die te groot waren gekozen, haastig geplaatst en daarna nooit meer bekeken.</p>
 <p>Vandaag werken we met zeven mensen vanuit onze werkplaats in Essen. We groeien bewust langzaam, zodat elke klant een vaste technicus houdt en we nooit werk aannemen dat we niet goed kunnen opvolgen.</p>
-</div>
 <ol class="timeline">
-<li><b>2009</b>Pieter start Aerven als zelfstandige verwarmingstechnicus.</li>
+<li><b>2009</b>Giel start als zelfstandige verwarmingstechnicus.</li>
 <li><b>2013</b>Erkenning als koeltechnicus. De eerste airco's en warmtepompen worden geplaatst.</li>
 <li><b>2018</b>Verhuis naar de werkplaats aan de Ambachtsweg. Het team telt vijf technici.</li>
 <li><b>2024</b>Ventilatie wordt een eigen afdeling, met meetapparatuur voor EPB-rapporten.</li>
 <li><b>2026</b>Meer dan 2.400 installaties in de Noorderkempen.</li>
 </ol>
+</div>
 </div></section>
 <section class="band"><div class="wrap">
 <h2>Wie je over de vloer krijgt</h2>
 <div class="team">
-<div class="person"><div class="mono" aria-hidden="true">PA</div><h3>Pieter Aerts</h3><p class="role">Zaakvoerder en technicus</p><p>Doet zelf nog de meeste plaatsbezoeken en berekeningen. Ruim 25 jaar ervaring met verwarming en koeling.</p></div>
+<div class="person"><div class="mono" aria-hidden="true">GD</div><h3>Giel De Laet</h3><p class="role">Zaakvoerder en technicus</p><p>Doet zelf nog de meeste plaatsbezoeken en berekeningen. Ruim 25 jaar ervaring met verwarming en koeling.</p></div>
 <div class="person"><div class="mono" aria-hidden="true">LV</div><h3>Lotte Verbist</h3><p class="role">Planning en klantendienst</p><p>Plant je afspraak in, volgt je premiedossier op en is je eerste aanspreekpunt aan de telefoon.</p></div>
 <div class="person"><div class="mono" aria-hidden="true">JM</div><h3>Jonas Mertens</h3><p class="role">Ventilatie en metingen</p><p>Ontwerpt ventilatiesystemen, regelt ze in en maakt de meetrapporten voor je EPB-dossier.</p></div>
 </div>
 </div></section>
-<section><div class="wrap split">
-<div>
+<section><div class="wrap values">
 <h2>Waar we voor staan</h2>
 <ul class="checks">
 <li>We adviseren wat je woning nodig heeft, ook als dat goedkoper is</li>
@@ -405,20 +440,22 @@ ${path === "/" ? dialScript : ""}
 <li>We laten een werf achter zoals we ze aantroffen</li>
 <li>Je kunt ons bellen, ook jaren na de plaatsing</li>
 </ul>
-</div>
-<div id="werkgebied">
+</div></section>
+<section class="band" id="werkgebied"><div class="wrap area">
+<div>
 <h2>Werkgebied</h2>
 <p style="margin-top:1.25rem">We werken binnen een straal van ongeveer 25 kilometer rond Essen, zodat we bij een storing snel ter plaatse zijn.</p>
 <ul class="towns"><li>Essen</li><li>Kalmthout</li><li>Wuustwezel</li><li>Brecht</li><li>Kapellen</li><li>Stabroek</li><li>Brasschaat</li><li>Schoten</li><li>Malle</li><li>Hoogstraten</li></ul>
 </div>
+<div class="map" id="map" role="img" aria-label="Kaart van het werkgebied: een straal van ongeveer 25 kilometer rond Essen"></div>
 </div></section>
 <section class="cta"><div class="wrap">
 <div><h2>Kennismaken?</h2><p>Kom langs in de werkplaats of plan een plaatsbezoek bij je thuis.</p></div>
 <div class="actions"><a class="btn btn-primary" href="/contact">Neem contact op</a></div>
-</div></section>`);
+</div></section>`, `<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin>`, mapScript);
 
   function contact(sent) {
-    return layout("/contact", "Contact | Aerven Klimaattechniek", "Neem contact op met Aerven Klimaattechniek in Essen voor een gratis plaatsbezoek of bij storing.", `
+    return layout("/contact", "Contact | Giel De Laet", "Neem contact op met Giel De Laet in Essen voor een gratis plaatsbezoek of bij storing.", `
 <div class="page-head"><div class="wrap">
 <p class="crumb"><a href="/">Home</a> / Contact</p>
 <h1>Contact</h1>
@@ -443,19 +480,18 @@ ${sent ? `<div class="notice" role="status"><p><b>Bedankt.</b> Dit is een demosi
 </form>
 </div>
 <aside class="aside">
-<h2>Aerven Klimaattechniek</h2>
+<h2>Giel De Laet</h2>
 <dl>
 <dt>Adres</dt><dd>Ambachtsweg 14<br>2910 Essen</dd>
 <dt>Telefoon</dt><dd><a href="tel:+3230000000">${PHONE}</a></dd>
 <dt>E-mail</dt><dd>${MAIL}</dd>
 <dt>Kantoor</dt><dd>Maandag tot vrijdag, 8 tot 17 uur</dd>
 </dl>
-<div class="urgent"><p><b>Storing?</b> Klanten met een onderhoudscontract bellen ons 7 dagen op 7. We zijn binnen 24 uur ter plaatse.</p></div>
 </aside>
 </div></section>`);
   }
 
-  const notFound = layout("", "Pagina niet gevonden | Aerven", "Deze pagina bestaat niet.", `
+  const notFound = layout("", "Pagina niet gevonden | Giel De Laet", "Deze pagina bestaat niet.", `
 <div class="page-head"><div class="wrap"><h1>Deze pagina bestaat niet</h1><p class="lede">Misschien is de link verouderd. Ga terug naar de homepagina of bekijk onze diensten.</p>
 <div class="actions"><a class="btn btn-primary" href="/">Naar home</a><a class="btn btn-ghost" href="/diensten">Bekijk diensten</a></div></div></div>`);
 
@@ -469,7 +505,8 @@ ${sent ? `<div class="notice" role="status"><p><b>Bedankt.</b> Dit is een demosi
       if (p === "/style.css") return new Response(css, { headers: { "content-type": "text/css; charset=utf-8", "cache-control": "public, max-age=3600" } });
       if (p === "/") return html(home);
       if (p === "/diensten") return html(diensten);
-      if (p === "/over-ons") return html(over);
+      if (p === "/over-mij") return html(over);
+      if (p === "/over-ons") return Response.redirect(url.origin + "/over-mij", 301);
       if (p === "/contact") return html(contact(request.method === "POST"));
       return html(notFound, 404);
     }
